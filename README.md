@@ -4,7 +4,7 @@
 
 **Semester:** Fall 2026
 
-**Instructor:** [Your instructor's name]
+**Instructor:** Markum Reed
 
 ## About This Repo
 
